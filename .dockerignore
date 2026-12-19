@@ -1,0 +1,31 @@
+# Dependencies and Git
+node_modules
+npm-debug.log
+.git
+.gitignore
+.mise.toml
+
+# Development and scratch scripts
+*.cjs
+apply_*.js
+fix_*.js
+audit_*.js
+count_*.js
+find_*.js
+fine_tune_*.js
+trace_*.js
+refine_*.js
+implement_*.js
+update_*.js
+
+# Development documentation, prompts and guides
+*.md
+BRIEF.md
+AGENTS.md
+CLAUDE.md
+documento_de_contexto_y_estructura.md
+
+# Development build configuration
+tsconfig.json
+vite.config.ts
+src/
